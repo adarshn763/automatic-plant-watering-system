@@ -1,8 +1,8 @@
 
-# Automatic Plant Watering System
+# Soil Moisture Monitoring and Alert System
 
 ## Project Overview
-An Arduino-based soil moisture monitoring system that detects the moisture level in soil and provides visual and sound alerts using LEDs and a buzzer.
+An Arduino-based system that monitors soil moisture levels and provides visual and sound alerts based on the moisture condition.
 
 ## Components Required
 - Arduino UNO
