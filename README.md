@@ -7,9 +7,7 @@ An Arduino-based soil moisture monitoring system that detects the moisture level
 ## Components Required
 - Arduino UNO
 - Soil Moisture Sensor
-- Red LED
-- Yellow LED
-- Green LED
+- RGB LED
 - 3 x 220 Ohm Resistors
 - Buzzer
 - Breadboard
